@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Лобочев И.А.">
+    <meta name="description" content="Kosmos: актуальные данные космических миссий, телеметрия орбитальных телескопов, каталог экзопланет и сводки солнечной активности.">
+    <meta name="keywords" content="исследование космоса, орбитальные телескопы, экзопланеты, солнечная активность, космические миссии, астрофизические наблюдения, каталог галактик">
+    <title>Орбита-7 — Центр космического мониторинга и астрофизики</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com1./css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com1./css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap
+" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrapper">
+        <!-- шапка -->
+        <header class="header">
+            <a href="index.html" class="logo-emblem" title="На главную">kosmos</a>
+            <div class="site-title">
+                <h1>Орбита-7</h1>
+                <p>Мониторинг дальнего космоса, орбитальная телеметрия и каталог экзопланет</p>
+            </div>
+        </header>
+
+
+        <!-- всплывающая навигация -->
+        <nav class="navbar" aria-label="Основная навигация">
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a href="#" class="nav-link"><i class="fa-solid fa-satellite-dish"></i> Сводка</a>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link"><i class="fa-solid fa-rocket"></i> Экспедиции <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                    <ul class="dropdown">
+                        <li><a href="#">Программа «Марс-2030»</a></li>
+                        <li><a href="#">Станция «Зенит-4»</a></li>
+                        <li><a href="#">Телескоп «Спектр-ИК»</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link"><i class="fa-solid fa-globe"></i> Каталог объектов <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                    <ul class="dropdown">
+                        <li><a href="#">Планеты земной группы</a></li>
+                        <li><a href="#">Газовые и ледяные гиганты</a></li>
+                        <li><a href="#">Экзопланеты</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link"><i class="fa-solid fa-database"></i> Архив данных</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Основная чась -->
+        <main class="main-content">
+            <!-- сетка 2х2 -->
+            <section class="cards-grid" aria-label="Объекты наблюдения">
+                <div class="card-frame">
+                    <article class="card">
+                        <div class="img-placeholder" data-label="images/card-1.jpg">
+                            <img src="images/card-1.jpg" alt="Туманность Ориона M42" onerror="this.style.display='none'">
+                        </div>
+                        <h3>Туманность Ориона</h3>
+                        <p>Зона активного формирования звёзд в 1344 световых годах от Солнечной системы</p>
+                    </article>
+                </div>
+
+                <div class="card-frame">
+                    <article class="card">
+                        <div class="img-placeholder" data-label="images/card-2.jpg">
+                            <img src="images/card-2.jpg" alt="Система колец Сатурна" onerror="this.style.display='none'">
+                        </div>
+                        <h3>Система колец Сатурна</h3>
+                        <p>Орбитальная структура из частиц водяного льда и силикатных включений</p>
+                    </article>
+                </div>
+
+                <div class="card-frame">
+                    <article class="card">
+                        <div class="img-placeholder" data-label="images/card-3.jpg">
+                            <img src="images/card-3.png" alt="Кратер Езеро на Марсе" onerror="this.style.display='none'">
+                        </div>
+                        <h3>Кратер Езеро на Марсе</h3>
+                        <p>Спектральный анализ глинистых отложений в русле марсианской дельты</p>
+                    </article>
+                </div>
+
+                <div class="card-frame">
+                    <article class="card">
+                        <div class="img-placeholder" data-label="images/card-4.jpg">
+                            <img src="images/card-3.jpg" alt="Галактика Андромеды M31" onerror="this.style.display='none'">
+                        </div>
+                        <h3>Галактика Андромеды (M31)</h3>
+                        <p>Ближайшая спиральная галактика, содержащая около триллиона звёзд</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- правая часть сводка -->
+            <div class="sidebar-frame">
+                <aside class="sidebar-articles" aria-label="Оперативные сводки">
+                    <div class="text-block">
+                        <h3>Коррекция орбиты зонда «Гелиос-4»</h3>
+                        <p>Двигатели малой тяги отработали 42 секунды, аппарат перешёл на рабочую гелиоцентрическую орбиту</p>
+                    </div>
+
+                    <div class="text-block">
+                        <h3>Атмосфера планеты TRAPPIST-1e</h3>
+                        <p>Инфракрасный спектрограф исключил наличие плотной водородной оболочки у четвёртой планеты системы</p>
+                    </div>
+
+                    <div class="text-block">
+                        <h3>Мониторинг солнечных вспышек</h3>
+                        <p>В активной области AR3842 зарегистрирован выброс корональной массы класса X1.4</p>
+                    </div>
+
+                    <div class="text-block">
+                        <h3>Тесты лунного модульного шлюза</h3>
+                        <p>Завершён цикл проверки герметичности и регенерации кислорода в вакуумной камере</p>
+                    </div>
+
+                    <div class="text-block">
+                        <h3>Быстрый радиовсплеск FRB 2026</h3>
+                        <p>Радиоинтерферометр зафиксировал серию импульсов длительностью 3,8 миллисекунды из созвездия Лебедя</p>
+                    </div>
+                </aside>
+            </div>
+        </main>
+
+        <!-- слайдер-->
+                <footer class="slider-section">
+            <button type="button" class="slider-btn prev-btn" id="prevBtn" aria-label="Предыдущий слайд">
+                &#8592;
+            </button>
+            
+            <div class="slider-viewport">
+                <div class="slide active">
+                    <h4>01 / График орбитальных запусков</h4>
+                    <p>Расписание стартов ракет-носителей и выведения научных спутников на текущий квартал.</p>
+                </div>
+                <div class="slide">
+                    <h4>02 / Телеметрия станции «Зенит-4»</h4>
+                    <p>Параметры микрогравитации и статус экспериментов на борту комплекса.</p>
+                </div>
+                <div class="slide">
+                    <h4>03 / Ввод в строй телескопа «Спектр-ИК»</h4>
+                    <p>Калибровка матриц для наблюдения пылевых дисков вокруг молодых звёзд.</p>
+                </div>
+            </div>
+
+            <button type="button" class="slider-btn next-btn" id="nextBtn" aria-label="Следующий слайд">
+                &#8594;
+            </button>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

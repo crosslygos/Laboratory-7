@@ -1,0 +1,441 @@
+/* палитра: 131B2B 2F4A63 5B91A3 CFEAE0 */
+/* базовые */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f3f7f6;
+    color: #131B2B;
+    line-height: 1.5;
+    padding: 0;
+}
+
+.wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f6f9f8;
+}
+
+/* 1 Шапка */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 35px;
+    background: linear-gradient(to right, #131B2B, #2F4A63);
+    color: #ffffff;
+    border-bottom: 1px solid #2F4A63;
+}
+
+/* эмблема */
+.logo-emblem {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    color: #CFEAE0;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 1.45rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: lowercase;
+    text-decoration: none;
+    flex-shrink: 0;
+    transition: border-color 0.15s, color 0.15s;
+}
+
+.logo-emblem:hover {
+    color: #ffffff;
+}
+
+
+.logo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.site-title h1 {
+    font-size: 1.55rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 2px;
+    color: #ffffff;
+}
+
+.site-title p {
+    font-size: 0.9rem;
+    color: #CFEAE0;
+}
+
+/* 2 всплывающая навигация */
+.navbar {
+    background-color: #1c2c42;
+    border-bottom: 1px solid #2F4A63;
+    padding: 0 35px;
+    position: relative;
+    z-index: 50;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 4px;
+}
+
+.nav-item {
+    position: relative;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    text-decoration: none;
+    color: #e6f2ee;
+    font-weight: 500;
+    font-size: 0.92rem;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.nav-link i {
+    color: #5B91A3;
+    font-size: 0.9rem;
+    transition: color 0.15s;
+}
+
+.nav-caret {
+    font-size: 0.72rem;
+    margin-left: 2px;
+}
+
+.nav-link:hover {
+    background-color: #2F4A63;
+    color: #ffffff;
+}
+
+.nav-link:hover i {
+    color: #CFEAE0;
+}
+
+/* выпадающее меню */
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 230px;
+    background-color: #131B2B;
+    border: 1px solid #2F4A63;
+    list-style: none;
+    z-index: 1000;
+    box-shadow: 0 8px 18px rgba(19, 27, 43, 0.28);
+}
+
+.nav-item.has-dropdown.open .dropdown {
+    display: block;
+}
+
+@media (hover: hover) {
+    .nav-item.has-dropdown:hover .dropdown {
+        display: block;
+    }
+
+    .nav-item.has-dropdown:hover {
+        z-index: 1001;
+    }
+}
+
+.dropdown li a {
+    display: block;
+    padding: 10px 16px;
+    text-decoration: none;
+    color: #e6f2ee;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #22354a;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.dropdown li:last-child a {
+    border-bottom: none;
+}
+
+.dropdown li a:hover {
+    background-color: #2F4A63;
+    color: #CFEAE0;
+}
+
+/* 3 основной поле */
+.main-content {
+    flex: 1;
+    display: flex;
+    gap: 32px;
+    padding: 32px 35px;
+}
+
+/* сетка 2x2 */
+.cards-grid {
+    flex: 1.35;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card-frame {
+    display: flex;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-frame:hover {
+    transform: translateY(-4px);
+}
+
+.card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border: 1px solid rgba(47, 74, 99, 0.24);
+    border-radius: 5px;
+    padding: 14px;
+    transition: box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-frame:hover .card {
+    box-shadow: 0 8px 18px rgba(19, 27, 43, 0.08);
+}
+
+/* плейсхолдер картинок */
+.img-placeholder {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: linear-gradient(to bottom right, #eef7f4, #CFEAE0);
+    border: 1px solid rgba(91, 145, 163, 0.35);
+    border-radius: 2px;
+    margin-bottom: 12px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-placeholder::before {
+    content: attr(data-label);
+    font-size: 0.78rem;
+    color: #2F4A63;
+    font-family: 'IBM Plex Mono', monospace;
+    text-align: center;
+    padding: 5px;
+}
+
+.img-placeholder img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 2;
+}
+
+.card h3 {
+    font-size: 1.02rem;
+    font-weight: 600;
+    color: #131B2B;
+    margin-bottom: 4px;
+}
+
+.card p {
+    font-size: 0.89rem;
+    color: #3f5266;
+}
+
+/* правая колонка */
+.sidebar-frame {
+    flex: 1;
+    display: flex;
+}
+
+.sidebar-articles {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+    background-color: #ffffff;
+    border: 1px solid rgba(47, 74, 99, 0.24);
+    border-radius: 5px;
+    padding: 18px 20px;
+}
+
+.text-block {
+    padding-bottom: 11px;
+    border-bottom: 1px solid #e3eeeb;
+}
+
+.text-block:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.text-block h3 {
+    font-size: 0.96rem;
+    font-weight: 600;
+    margin-bottom: 3px;
+    color: #2F4A63;
+}
+
+.text-block p {
+    font-size: 0.87rem;
+    line-height: 1.4;
+    color: #3f5266;
+}
+
+/* 4 слайдер внизу*/
+.slider-section {
+    background-color: #CFEAE0;
+    border-top: 1px solid #b5d8cc;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+    gap: 2px;
+    align-items: stretch;
+}
+
+.slider-btn {
+    background: linear-gradient(to bottom, #2F4A63, #131B2B);
+    color: #CFEAE0;
+    border: none;
+    border-radius: 0;
+    width: 100%;
+    min-height: 80px;
+    font-size: 1.55rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s, color 0.15s;
+}
+
+.slider-btn:hover {
+    background: linear-gradient(to bottom, #5B91A3, #2F4A63);
+    color: #ffffff;
+}
+
+.slider-btn:active i {
+    transform: scale(0.92);
+}
+
+.slider-viewport {
+    background: linear-gradient(to bottom, #2F4A63, #131B2B);
+    color: #ffffff;
+    border: none;
+    border-radius: 0;
+    padding: 16px 24px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide {
+    display: none;
+}
+
+.slide.active {
+    display: block;
+    animation: fadeIn 0.2s ease;
+}
+
+.slide h4 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.slide p {
+    font-size: 0.9rem;
+    color: #CFEAE0;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/*  медиа теги */
+/* <1000 */
+@media (max-width: 1000px) {
+    .main-content {
+        flex-direction: column;
+        gap: 24px;
+        padding: 20px;
+    }
+
+    .header,
+    .navbar {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+/* < 500px */
+@media (max-width: 500px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 18px 15px;
+    }
+
+    .navbar {
+        padding: 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .nav-link {
+        border-bottom: 1px solid #2F4A63;
+    }
+
+    .dropdown {
+        position: static;
+        border: none;
+        border-top: 1px solid #2F4A63;
+        box-shadow: none;
+        background-color: #131B2B;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .slider-section {
+        grid-template-columns: 1fr 3.5fr 1fr;
+        gap: 2px;
+    }
+
+    .slider-btn {
+        min-height: 66px;
+        font-size: 1.25rem;
+    }
+
+    .slider-viewport {
+        padding: 12px 10px;
+    }
+
+    .slide h4 {
+        font-size: 0.92rem;
+    }
+}
